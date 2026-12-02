@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Egészségkalkulátor</title>
+</head>
+<body>
+
+    <header>
+        <h1>Egészségkalkulátor</h1>
+        <nav>
+            <a href="#bmi">BMI kalkulátor</a>
+            <a href="#bmr">BMR kalkulátor</a>
+            <a href="#tdee">TDEE kalkulátor</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="bmi">
+            <div class="bmiDiv">
+                <h2>BMI kalkulátor</h2>
+                <form id="bmi-form" onsubmit="handleBMI(event)">
+                    <label>Magasság (cm):
+                        <input class="input" type="number" id="bmi-height" required min="1">
+                    </label>
+                    <label>Testsúly (kg):
+                        <input class="input" type="number" id="bmi-weight" required min="1">
+                    </label>
+                    <button type="submit">BMI számítása</button>
+                </form>
+            </div>
+            <div id="bmi-result" class="result"></div>
+        </section>
+
+        <hr>
+
+        <section id="bmr">
+            <div class="bmrDiv">
+                <h2>BMR kalkulátor</h2>
+                <form id="bmr-form" onsubmit="handleBMR(event)">
+                    <label>Testsúly (kg):
+                        <input class="input" type="number" id="bmr-weight" required min="1">
+                    </label>
+                    <label>Magasság (cm):
+                        <input class="input" type="number" id="bmr-height" required min="1">
+                    </label>
+                    <label>Életkor:
+                        <input class="input" type="number" id="bmr-age" required min="1">
+                    </label>
+                    <div>
+                        <label class="nem">Nem:
+                            <div>
+                                <input type="radio" name="gender" value="M" checked>
+                                Férfi
+                                <input type="radio" name="gender" value="F">
+                                Nő
+                            </div>
+                        </label>
+                    </div>
+                    <button type="submit">BMR számítása</button>
+                </form>
+            </div>
+            <div id="bmr-result" class="result"></div>
+        </section>
+
+        <hr>
+        
+        <section id="tdee">
+            <div class="tdeeDiv">
+                <h2>TDEE kalkulátor</h2>
+                <form id="tdee-form" onsubmit="handleTDEE(event)">
+                    <label>BMR (kcal):
+                        <input class="input" type="number" id="tdee-bmr" required min="1">
+                    </label>
+                    <label>Aktivitási szint:
+                        <select id="activity" required>
+                            <option value="">Válassz aktivitási szintet!</option>
+                        </select>
+                    </label>
+                    <button type="submit">TDEE számítása</button>
+                </form>
+            </div>
+            <div id="tdee-result" class="result"></div>
+        </section>
+
+        <hr>
+
+    </main>
+
+    <footer>
+        <p>Egészségkalkulátor – 2026</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>

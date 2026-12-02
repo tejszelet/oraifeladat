@@ -1,0 +1,38 @@
+body {
+    background-color: #354D40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bmiDiv, .bmrDiv, .tdeeDiv {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  width: 250px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+#bmi-form, #bmr-form, #tdee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+button {
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  background-color: #10b981;
+}
+
+.input {
+  width: 85%;
+  height: 30px;
+  border-radius: 5px;
+}

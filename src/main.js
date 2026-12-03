@@ -20,7 +20,13 @@ window.handleBMI = function handleBMI(event) {
 
     try {
         const result = calculateBMI(height / 100, weight)
-        renderResult('bmi-result', `BMI értéked: ${result.bmi} - ${result.message}`)
+        renderResult('bmi-result', `
+            <div class="card">
+                <img src="./src/images/${result.image}">
+                <h3>${result.category}</h3>
+                <p style="color: black;">${result.message}</p>
+            </div>
+            `)
     } catch (error) {
         renderResult('bmi-result', error.message)
     }

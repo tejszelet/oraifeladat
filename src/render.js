@@ -8,5 +8,5 @@ export function renderActivityOptions(rules){
 }
 
 export function renderResult(id, message) {
-    document.getElementById(id).textContent = message
+    document.getElementById(id).innerHTML = message
 }

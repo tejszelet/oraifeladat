@@ -1,11 +1,38 @@
 body {
-    background-color: #354D40;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  margin: 0;
+  padding: 0;
+  background-color: #354D40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.bmiDiv, .bmrDiv, .tdeeDiv {
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #003D20;
+  width: 100%;
+  color: white;
+  box-sizing: border-box;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+a {
+  color: white;
+}
+
+.bmiDiv,
+.bmrDiv,
+.tdeeDiv {
   display: flex;
   flex-direction: column;
   background-color: white;
@@ -16,11 +43,39 @@ body {
   padding: 10px;
 }
 
-#bmi-form, #bmr-form, #tdee-form {
+#bmi-form,
+#bmr-form,
+#tdee-form {
   display: flex;
   flex-direction: column;
   gap: 15px;
   padding-bottom: 10px;
+  text-align: center;
+}
+
+#bmi,
+#bmr,
+#tdee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  width: 250px;
+  height: 275px;
+  background-color: #B2E2D7;
+  color: #008f72;
+  padding: 10px;
   text-align: center;
 }
 
@@ -35,4 +90,17 @@ button {
   width: 85%;
   height: 30px;
   border-radius: 5px;
+}
+
+img {
+  width: 100%;
+  height: 90px;
+  object-fit: contain;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  width: 175px;
 }
